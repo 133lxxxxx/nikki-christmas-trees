@@ -22,10 +22,12 @@
 
 ## 说明
 
-- 整站就是单文件 `index.html`：道具图标和背景音乐都以 base64 内嵌，下载下来双击即可离线打开。
+- `index.html` 是线上使用的轻量版：图标和音乐从同目录的 `assets/` 读取，HTML 只有约 40 KB，手机打开更快。
+- `standalone.html` 是单文件版：图标和音乐都以 base64 内嵌（约 5 MB），可以单独发给别人、离线双击打开。
 - `preview.png`、`preview-modal.png` 是页面效果截图。
-- `assets/` 里是原始素材（图标 PNG 与 `bgm.mp3`），方便替换。
+- `assets/` 里是素材（图标 PNG 与 `bgm.mp3`），方便替换。
 - 页面用 Canvas 2D 绘制，无外部依赖、无构建步骤。
+- 树的高度由 Canvas 画布自身比例撑开，不依赖 CSS `aspect-ratio`，老一些的手机浏览器 / 微信内置浏览器也能正常显示。
 
 ## 素材来源
 
